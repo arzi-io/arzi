@@ -33,8 +33,8 @@ complaints.
 
 Vercel Blob is not used: its free plan allows 2,000 uploads a month, and going over locks every stored file for 30 days.
 
-Without `DATABASE_URL` and the `S3_*` variables the site deploys as a preview: it says so on every page and collects
-nothing. Add them and redeploy to open it.
+On Vercel the site is a preview until every key is set and `SITE_OPEN` is `yes`: it says so on every page and collects
+nothing. Opening it is a separate, deliberate step: set `SITE_OPEN` and redeploy.
 
 ## The outcome record
 
