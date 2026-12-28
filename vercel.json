@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run migrate -- --if-configured && npm run build",
+  "regions": ["sin1"],
+  "crons": [{ "path": "/api/cron/purge", "schedule": "30 20 * * *" }]
+}
